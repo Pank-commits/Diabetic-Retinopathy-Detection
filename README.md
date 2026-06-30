@@ -144,6 +144,3 @@ Aspiring AI/GenAI Engineer | Data Analyst | Data Engineering Enthusiast
 License
 
 This project is developed for educational and research purposes.
-
-
-This README will make your repository look professional and attractive to recruiters.
